@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Cat 👋
 
-<!--
-**catherinecrusher/catherinecrusher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help consumer-facing law firms run better: smoother client experience, stronger consult-to-retain rates, and systems that scale.
 
-Here are some ideas to get you started:
+- **Co-founder, [Law Firm Systems Co.](https://lawfirmsystemsco.com)**, an operations consultancy for consumer law firms
+- **Former Senior Director of Client Services** at a Seattle law firm, where I helped grow the business 9X (4 to 36 people)
+- **55% average close rate** across 2,500+ client consultations
+- Certificates in **AI Governance** (Harvard Data Science Initiative) and **AI Business Strategy** (Johns Hopkins)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm building
+- **[Hustle & Bot](https://hustleandbot.com)**: AI assistants set up and managed for local businesses
+- **[Memento Mori One](https://mementomori.one)**: a place to plan the music for your memorial *(launching soon)*
+
+### Find me
+[Website](https://catherinecrusher.com) · [LinkedIn](https://www.linkedin.com/in/catherinecrusher/)
